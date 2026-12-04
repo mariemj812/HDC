@@ -8,13 +8,13 @@ export default function ProduitsRedirectPage() {
   const router = useRouter();
 
   useEffect(() => {
-    router.replace('/products/');
+    router.replace('/products');
   }, [router]);
 
   return (
     <main className="container section" style={{ paddingTop: '140px', textAlign: 'center', minHeight: '60vh' }}>
       <p>
-        Redirection vers <Link href="/products/">Nos Produits</Link>...
+        Redirection vers <Link href="/products">Nos Produits</Link>...
       </p>
     </main>
   );
