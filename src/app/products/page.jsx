@@ -1,5 +1,4 @@
 import ProductGrid from '../../components/organisms/ProductGrid/ProductGrid';
-import AllProductsCatalog from '../../components/organisms/AllProductsCatalog/AllProductsCatalog';
 
 export const metadata = {
   title: 'Nos Produits | HDC Pharma',
@@ -10,7 +9,6 @@ export default function Products() {
   return (
     <div style={{ paddingTop: '100px' }}>
       <ProductGrid />
-      <AllProductsCatalog />
     </div>
   );
 }
