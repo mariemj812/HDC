@@ -1,0 +1,243 @@
+.about-page {
+  padding-top: 80px;
+}
+
+/* Hero */
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 8rem 0 6rem;
+  background: var(--bg-color);
+}
+
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.about-hero-text {
+  position: relative;
+  z-index: 10;
+}
+
+.about-hero-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.3;
+}
+
+.about-hero-blob.blob-1 {
+  top: -100px; left: -100px;
+  width: 500px; height: 500px;
+  background: rgba(2, 132, 199, 0.2);
+}
+
+.about-hero-blob.blob-2 {
+  bottom: -100px; right: -100px;
+  width: 400px; height: 400px;
+  background: rgba(13, 148, 136, 0.15);
+}
+
+.about-label {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-teal));
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 0.4rem 1.2rem;
+  border-radius: 9999px;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.about-hero-text h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  color: var(--primary-dark);
+}
+
+.about-lead {
+  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  color: var(--text-muted);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.image-wrapper {
+  position: relative;
+  border-radius: 2rem;
+  padding: 1rem;
+  overflow: hidden;
+  transition: transform 0.5s ease;
+}
+
+.image-wrapper.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: block;
+}
+
+.image-wrapper:hover {
+  transform: translateY(-10px);
+}
+
+/* Piliers */
+.about-pillars {
+  margin-top: -4rem;
+  position: relative;
+  z-index: 20;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.pillar-card {
+  padding: 3rem 2rem;
+  border-radius: 2rem;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.pillar-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 2rem;
+}
+
+.pillar-card h3 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+  margin-bottom: 1rem;
+}
+
+.pillar-card p {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Sections split avec images */
+.about-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.about-split-grid.reverse {
+  direction: rtl;
+}
+
+.about-split-grid.reverse .about-split-content {
+  direction: ltr;
+}
+
+.about-split-content h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  color: var(--primary-dark);
+  margin-bottom: 1.5rem;
+}
+
+.about-sub {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+  line-height: 1.7;
+}
+
+.bg-light {
+  background: #f8fafc;
+}
+
+/* Listes */
+.poles-list, .performance-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.pole-item {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 1.5rem;
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+  font-weight: 600;
+  color: var(--primary-dark);
+  font-size: 1.1rem;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.pole-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary-blue);
+  flex-shrink: 0;
+}
+
+.performance-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  font-size: 1.1rem;
+  color: var(--primary-dark);
+  line-height: 1.5;
+}
+
+.check-icon {
+  color: var(--secondary-teal);
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 1024px) {
+  .about-hero-grid, .about-split-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    text-align: center;
+  }
+  
+  .about-hero-text, .about-sub {
+    max-width: 100%;
+  }
+  
+  .about-split-grid.reverse {
+    direction: ltr;
+  }
+  
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-hero-image {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}

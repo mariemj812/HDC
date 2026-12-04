@@ -1,0 +1,92 @@
+.gamme-detail-page {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+/* Hero avec image de fond de la gamme */
+.gamme-detail-hero {
+  position: relative;
+  min-height: 360px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+}
+
+.gamme-detail-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 30, 60, 0.45) 0%,
+    rgba(0, 30, 60, 0.75) 100%
+  );
+}
+
+.gamme-detail-hero-content {
+  position: relative;
+  z-index: 10;
+  padding-bottom: 3rem;
+  padding-top: 3rem;
+}
+
+.gamme-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  transition: color 0.2s;
+}
+
+.gamme-back-link:hover {
+  color: white;
+}
+
+.gamme-detail-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  color: white;
+  margin: 0 0 1rem 0;
+  line-height: 1.1;
+}
+
+.gamme-detail-subtitle {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 600px;
+  margin: 0;
+}
+
+/* Section produits */
+.gamme-products-section {
+  background: var(--surface);
+}
+
+.gamme-products-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.gamme-products-count {
+  color: var(--text-muted);
+  margin-bottom: 3rem;
+  font-size: 1rem;
+}
+
+.gamme-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.75rem;
+}
+
+@media (max-width: 768px) {
+  .gamme-detail-hero {
+    min-height: 280px;
+  }
+  .gamme-products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}

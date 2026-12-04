@@ -1,0 +1,648 @@
+[
+  {
+    "id": "ophtalmologie",
+    "name": "Ophtalmologie",
+    "icon": "Eye",
+    "description": "Solutions expertes pour le soin, l'hydratation et le confort quotidien de vos yeux.",
+    "gamme_image": "/images/gammes/ophtalmologie.png",
+    "products": [
+      {
+        "slug": "calmofta-collyre",
+        "name": "Calmofta Collyre",
+        "description": "Collyre apaisant pour les yeux irrités et rouges.",
+        "image": "/images/products/ophtalmologie/Calmofta.png",
+        "catalogStatus": "pending"
+      },
+      {
+        "slug": "duofta",
+        "name": "Duofta",
+        "description": "Capsules à double action pour la nutrition oculaire.",
+        "image": "/images/products/ophtalmologie/Duofta.png",
+        "catalogStatus": "pending"
+      },
+      {
+        "slug": "viscodrop-collyre",
+        "name": "Viscodrop Collyre",
+        "description": "Larmes artificielles viscoélastiques à longue durée d'action.",
+        "image": "/images/products/ophtalmologie/Viscodrop.png",
+        "catalogStatus": "pending"
+      },
+      {
+        "slug": "vitrofta",
+        "name": "Vitrofta",
+        "registeredName": "VITROFTA®",
+        "categoryTag": "Complément alimentaire",
+        "activeIngredient": "Collagène hydrolysé, extrait sec de raisin rouge et Vitamine E",
+        "packaging": "Boîte de 30 gélules",
+        "boxMentions": ["1 gélule / jour"],
+        "description": "Soutien nutritionnel pour le maintien d'une vision normale et la protection du corps vitré.",
+        "image": "/images/products/ophtalmologie/Vitrofta.png",
+        "catalogStatus": "complete",
+        "catalogPage": 6,
+        "highlights": [
+          "Aide au maintien d'une vision normale",
+          "Renouvellement du gel vitréen",
+          "Protège contre le processus de vieillissement du corps vitré."
+        ]
+      },
+      {
+        "slug": "glaucoline",
+        "name": "Glaucoline",
+        "registeredName": "GLAUCOLINE",
+        "categoryTag": "Complément alimentaire",
+        "activeIngredient": "Citicoline",
+        "packaging": "Boîte de 30 gélules",
+        "description": "Complément alimentaire à base de Citicoline contribuant au maintien d'une vision normale.",
+        "image": "/images/products/ophtalmologie/Glaucoline.png",
+        "catalogStatus": "complete",
+        "catalogPage": 6,
+        "highlights": [
+          "Glaucomes à angle ouvert avérés",
+          "Pression intra-oculaire modérée",
+          "Hypertensions oculaires isolées",
+          "Glaucomes à PIO normale"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "orl",
+    "name": "ORL & Sphère Respiratoire",
+    "icon": "Wind",
+    "description": "Traitements doux et naturels pour dégager les voies respiratoires et apaiser la gorge.",
+    "gamme_image": "/images/gammes/orl.png",
+    "products": [
+      {
+        "slug": "angiflash",
+        "name": "Angiflash",
+        "registeredName": "AngiFLASH® — Spray maux de gorge",
+        "categoryTag": "Dispositif médical — Maux de gorge",
+        "activeIngredient": "Eau de mer hypertonique (2,2 %), glycérine végétale, miel d'acacia, propolis, huiles essentielles BIO (Thym linalol, Ravintsara, Gaulthérie) et menthe naturelle",
+        "packaging": "Flacon spray 20 ml (~140 pulvérisations)",
+        "targetAudience": "Adultes et enfants à partir de 6 ans",
+        "boxMentions": [
+          "Action rapide (< 3 min)",
+          "Goût miel / citron",
+          "Formule d'origine naturelle, sans conservateurs ni lidocaïne"
+        ],
+        "description": "Spray pour la gorge d'origine naturelle au goût miel/citron pour soulager, adoucir et purifier rapidement les maux de gorge, picotements et difficultés à avaler.",
+        "image": "/images/products/ophtalmologie/Angiflash.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Soulage douleurs, irritations, sensations de brûlure, difficultés de déglutition et enrouement",
+          "Agit rapidement en moins de 3 minutes pour plus d'une heure d'effet apaisant",
+          "Décongestionne la gorge par action osmotique tout en hydratant et tapissant la muqueuse (glycérine et miel)",
+          "Formule d'origine naturelle sans cortisone, sans lidocaïne ni conservateur"
+        ],
+        "posology": "Adultes et enfants à partir de 6 ans : 3 pulvérisations dans la gorge, jusqu'à 6 fois par jour.",
+        "precautions": "Ne pas utiliser chez l'enfant de moins de 6 ans, pendant la grossesse ou l'allaitement, ni en cas d'allergie à l'un des composants."
+      },
+      {
+        "slug": "rhinaction",
+        "name": "Rhinaction",
+        "registeredName": "RHINaction® — Spray nasal",
+        "categoryTag": "Dispositif médical — Nez bouché, rhume & rhinopharyngite",
+        "activeIngredient": "Eau de mer hypertonique (2,2 %), huiles essentielles de Ravintsara et Thym linalol, extrait de menthe des champs",
+        "packaging": "Flacon spray 20 ml",
+        "targetAudience": "Adultes et enfants à partir de 3 ans",
+        "boxMentions": [
+          "Triple action : décongestionne, fluidifie, purifie",
+          "Action rapide dès 1 min",
+          "Formule d'origine naturelle"
+        ],
+        "description": "Spray nasal d'origine naturelle à triple action (osmotique, mucolytique et purifiante) pour décongestionner rapidement le nez bouché en cas de rhume ou rhinopharyngite.",
+        "image": "/images/products/orl/Rhinaction.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Décongestionne rapidement dès la 1ère minute par effet osmotique",
+          "Fluidifie les mucosités et purifie les fosses nasales en aidant à éliminer virus et bactéries",
+          "Sans effet de rebond, sans accoutumance et sans effet asséchant"
+        ],
+        "posology": "Adultes et enfants > 15 ans : 1 pulvérisation dans chaque narine jusqu'à 6 fois par jour. Enfants de 3 à 15 ans : 1 pulvérisation dans chaque narine jusqu'à 4 fois par jour.",
+        "precautions": "Ne pas utiliser chez l'enfant de moins de 3 ans, pendant la grossesse ou l'allaitement, ni en cas d'asthme ou d'allergie à l'un des composants. Des picotements temporaires peuvent survenir."
+      },
+      {
+        "slug": "actigrip",
+        "name": "Actigrip",
+        "registeredName": "ACTIGRIP® — Suspension buvable",
+        "categoryTag": "Complément alimentaire — Nez & Gorge",
+        "activeIngredient": "Échinacée - Primevère - Sureau - Guimauve",
+        "packaging": "Boîte de 8 shots",
+        "description": "Suspension buvable en shots pour aider à soulager le nez et la gorge.",
+        "image": "/images/products/orl/Actigrip.png",
+        "catalogStatus": "complete",
+        "catalogPage": 6,
+        "highlights": [
+          "Combat les virus et les bactéries",
+          "Soulage les maux de gorges et les céphalées",
+          "Débloque le nez et les sinus",
+          "Réduit les surinfections et les complications"
+        ]
+      },
+      {
+        "slug": "toumix-adulte",
+        "name": "Toumix Adulte",
+        "registeredName": "TOUMIX® ADULTE — Suspension buvable",
+        "categoryTag": "Complément alimentaire — Aide à apaiser la toux",
+        "activeIngredient": "Guimauve - Grindélia - Sureau - Propolis",
+        "packaging": "Flacon 150ml",
+        "targetAudience": "Adultes",
+        "boxMentions": ["Sans Colorant - Sans Arôme"],
+        "description": "Suspension buvable à base d'extraits naturels pour calmer l'irritation et dégager le mucus chez l'adulte.",
+        "image": "/images/products/orl/Toumix_Adulte.png",
+        "catalogStatus": "complete",
+        "catalogPage": 5,
+        "highlights": [
+          "Calme l'irritation",
+          "Dégage le mucus."
+        ]
+      },
+      {
+        "slug": "toumix-enfant",
+        "name": "Toumix Enfant",
+        "registeredName": "TOUMIX® ENFANT — Suspension buvable",
+        "categoryTag": "Complément alimentaire — Aide à apaiser la toux",
+        "activeIngredient": "Guimauve - Grindélia - Sureau - Propolis",
+        "packaging": "Flacon 150ml",
+        "targetAudience": "Enfants dès 3 ans",
+        "boxMentions": ["Sans Sucre - Sans Alcool - Sans Arôme"],
+        "description": "Suspension buvable naturelle adaptée aux enfants dès 3 ans pour apaiser la toux et dégager les voies respiratoires.",
+        "image": "/images/products/orl/Toumix_Enfant.png",
+        "catalogStatus": "complete",
+        "catalogPage": 5,
+        "highlights": [
+          "Calme l'irritation",
+          "Dégage le mucus.",
+          "Sans sucre ajouté."
+        ]
+      },
+      {
+        "slug": "toumix-sans-sucre",
+        "name": "Toumix Sans Sucre",
+        "registeredName": "TOUMIX® SANS SUCRE — Suspension buvable",
+        "categoryTag": "Complément alimentaire — Aide à apaiser la toux",
+        "activeIngredient": "Guimauve - Grindélia - Sureau - Propolis",
+        "packaging": "Flacon 150ml",
+        "targetAudience": "Adultes (diabétiques et patients sous régime diététique)",
+        "boxMentions": ["Sans Sucre - Sans Alcool"],
+        "description": "Suspension buvable sans sucre et sans alcool adaptée aux personnes diabétiques et sous régime diététique.",
+        "image": "/images/products/orl/Toumix_Sans_Sucre.png",
+        "catalogStatus": "complete",
+        "catalogPage": 5,
+        "highlights": [
+          "Pour les diabétiques et les patients sous régime diététique."
+        ]
+      },
+      {
+        "slug": "physiomer-bebe-confort",
+        "name": "Physiomer Bébé Confort",
+        "registeredName": "PHYSIOMER® Baby Mist — Bébé Confort",
+        "categoryTag": "Dispositif médical — Hygiène nasale nourrisson",
+        "activeIngredient": "100 % eau de mer naturelle, isotonique et stérile (9 g/l en NaCl)",
+        "packaging": "Flacon micro-diffusion 115 ml",
+        "targetAudience": "Nourrissons et bébés dès la naissance",
+        "boxMentions": [
+          "Embout confort souple",
+          "Sans gaz propulseur",
+          "Sans conservateur"
+        ],
+        "description": "Solution d'eau de mer 100 % naturelle en micro-diffusion douce avec embout confort sécurisé pour l'hygiène quotidienne et le nez encombré du nourrisson dès la naissance.",
+        "image": "/images/products/orl/Physiomer_Bebe_Confort.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Nettoie et hydrate en douceur les fosses nasales fragiles du nourrisson dès la naissance",
+          "Élimine l'excès de mucus, poussières et allergènes en cas de rhume ou rhinopharyngite",
+          "Rétablit la respiration pour un meilleur confort pendant le sommeil et l'alimentation",
+          "Aide à prévenir les complications ORL"
+        ],
+        "posology": "1 à 3 pulvérisations par narine, jusqu'à 6 fois par jour selon les besoins (allonger bébé et incliner sa tête sur le côté).",
+        "precautions": "Ne jamais pencher la tête du nourrisson en arrière lors du lavage. Nettoyer l'embout à l'eau chaude après chaque utilisation."
+      },
+      {
+        "slug": "physiomer-eucalyptus",
+        "name": "Physiomer Eucalyptus",
+        "registeredName": "PHYSIOMER® Eucalyptus",
+        "categoryTag": "Dispositif médical — Spray nasal décongestionnant",
+        "activeIngredient": "97 % d'eau de mer hypertonique (22 g/l en sels minéraux), huile essentielle d'Eucalyptus globulus et menthol",
+        "packaging": "Flacon spray 135 ml",
+        "targetAudience": "Adultes et enfants à partir de 6 ans",
+        "boxMentions": [
+          "Sans conservateur",
+          "Sans gaz propulseur",
+          "Sans corticoïdes ni vasoconstricteurs"
+        ],
+        "description": "Spray nasal associant eau de mer hypertonique et huile essentielle d'Eucalyptus globulus pour soulager rapidement la congestion nasale et procurer une sensation de fraîcheur.",
+        "image": "/images/products/orl/Physiomer_Eucalyptus.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Décongestionne la muqueuse nasale en cas de rhume ou de rhinosinusite",
+          "Aide à éliminer le mucus, les virus et les bactéries",
+          "Procure une sensation de fraîcheur durable tout en restaurant une respiration normale"
+        ],
+        "posology": "Adultes et enfants dès 6 ans : pulvériser 1 seconde dans chaque narine, 2 à 3 fois par jour (jusqu'à 6 fois par jour selon les besoins).",
+        "precautions": "Ne pas utiliser chez l'enfant de moins de 6 ans, pendant la grossesse ou l'allaitement, en cas d'asthme ou d'allergie à l'un des composants."
+      },
+      {
+        "slug": "physiomer-hypertonique",
+        "name": "Physiomer Hypertonique",
+        "registeredName": "PHYSIOMER® Hypertonic",
+        "categoryTag": "Dispositif médical — Spray nasal décongestionnant",
+        "activeIngredient": "100 % eau de mer naturelle, hypertonique et stérile (22 g/l en sels minéraux totaux)",
+        "packaging": "Flacon spray 135 ml",
+        "targetAudience": "Adultes et enfants à partir de 2 ans",
+        "boxMentions": [
+          "Effet osmotique naturel",
+          "Sans gaz propulseur",
+          "Sans conservateur"
+        ],
+        "description": "Solution d'eau de mer hypertonique à action décongestionnante naturelle pour déboucher le nez en cas de rhume, sinusite ou rhinite allergique.",
+        "image": "/images/products/orl/Physiomer_Hypertonique.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Décongestionne naturellement la muqueuse nasale par action osmotique",
+          "Alternative efficace aux décongestionnants médicamenteux, sans effet rebond",
+          "Élimine l'excès de sécrétions et rétablit la respiration nasale (rhume, sinusite, rhinite allergique)",
+          "Aide à évacuer les virus et bactéries et réduit le risque de complications (otites)"
+        ],
+        "posology": "Adultes et enfants dès 2 ans : pulvériser 1 à 3 secondes dans chaque narine, 2 à 3 fois par jour (jusqu'à 6 fois par jour si nécessaire).",
+        "precautions": "Des picotements temporaires peuvent survenir en cas d'irritation nasale. Consulter un professionnel de santé si les symptômes persistent au-delà de 10 jours."
+      },
+      {
+        "slug": "physiomer-jet-normal",
+        "name": "Physiomer Jet Normal",
+        "registeredName": "PHYSIOMER® Normal Jet",
+        "categoryTag": "Dispositif médical — Hygiène nasale quotidienne",
+        "activeIngredient": "100 % eau de mer naturelle, isotonique et stérile (9 g/l en NaCl)",
+        "packaging": "Flacon spray 135 ml",
+        "targetAudience": "Adultes et enfants à partir de 6 ans",
+        "boxMentions": [
+          "Jet dynamique",
+          "Prévention active",
+          "Sans conservateur"
+        ],
+        "description": "Spray nasal isotonique à jet continu pour le nettoyage quotidien, l'humidification et la prévention active des infections ORL chez l'enfant et l'adulte.",
+        "image": "/images/products/orl/Physiomer_Jet_Normal.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Nettoie en profondeur et élimine les sécrétions nasales, poussières, allergènes et polluants",
+          "Humidifie les fosses nasales et protège la muqueuse des agressions extérieures",
+          "Aide à soulager les symptômes du rhume ou de la rhinite allergique",
+          "Contribue à prévenir les infections secondaires ORL (rhumes, rhinopharyngites, otites)"
+        ],
+        "posology": "Hygiène quotidienne : 2 pulvérisations dans chaque narine matin et soir. En cas de symptômes (rhume, rhinite) : utiliser plusieurs fois par jour selon les besoins.",
+        "precautions": "Nettoyer et sécher l'embout à l'eau chaude après chaque utilisation."
+      },
+      {
+        "slug": "physiomer-jet-fort",
+        "name": "Physiomer Jet Fort",
+        "registeredName": "PHYSIOMER® Strong Jet (Jet Fort)",
+        "categoryTag": "Dispositif médical — Lavage nasal intensif",
+        "activeIngredient": "100 % eau de mer naturelle, isotonique et stérile (9 g/l en NaCl)",
+        "packaging": "Flacon spray 210 ml",
+        "targetAudience": "Adultes et enfants à partir de 10 ans",
+        "boxMentions": [
+          "Jet puissant",
+          "Soins post-opératoires",
+          "Sans gaz propulseur"
+        ],
+        "description": "Spray directionnel à jet puissant pour un lavage intensif des fosses nasales en cas d'encombrement sévère ou de soins post-opératoires.",
+        "image": "/images/products/orl/Physiomer_Jet_Fort.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Assure un rinçage approfondi des cavités nasales",
+          "Recommandé en cas de sécrétions épaisses, collantes, purulentes ou de croûtes nasales",
+          "Indiqué en soins post-opératoires suite à une chirurgie endonasale ou sinusale (sur avis médical)",
+          "Aide à prévenir les surinfections ORL"
+        ],
+        "posology": "Adultes et enfants dès 10 ans : 1 à 4 pulvérisations par jour (1 à 2 secondes par narine), ou selon avis médical en suivi post-opératoire.",
+        "precautions": "Des picotements temporaires peuvent survenir en cas d'irritation. Consulter un professionnel de santé si les symptômes persistent au-delà de 10 jours."
+      },
+      {
+        "slug": "physiomer-unidoses",
+        "name": "Physiomer Unidoses",
+        "registeredName": "PHYSIOMER® Baby Unidoses",
+        "categoryTag": "Dispositif médical — Hygiène nasale et oculaire",
+        "activeIngredient": "100 % eau de mer naturelle, isotonique et stérile",
+        "packaging": "Boîte de 30 unidoses de 5 ml",
+        "targetAudience": "Nouveau-nés et bébés dès la naissance",
+        "boxMentions": [
+          "Stérile et sans conservateur",
+          "Ne pique pas",
+          "Hygiène du nez et des paupières"
+        ],
+        "description": "Unidoses stériles d'eau de mer 100 % naturelle, formule douce qui ne pique pas, pour le nettoyage quotidien du nez et l'hygiène des paupières dès la naissance.",
+        "image": "/images/products/orl/Physiomer_Unidoses.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Nettoie et humidifie le nez de bébé tout en douceur dès la naissance",
+          "Liquéfie les glaires excédentaires, évacue poussières et allergènes et aide à respirer librement",
+          "Adapté également à l'hygiène des paupières et des yeux avec une compresse stérile",
+          "Unidoses stériles pratiques au quotidien et en déplacement"
+        ],
+        "posology": "Voie nasale : 1 lavage par narine au quotidien ou avant les tétées/repas en cas de nez encombré. Voie oculaire : appliquer aussi souvent que nécessaire avec une compresse stérile.",
+        "precautions": "Unidose à usage unique et personnel : jeter l'unidose immédiatement après utilisation."
+      },
+      {
+        "slug": "physiomer-mouche-bebe",
+        "name": "Physiomer Mouche Bébé",
+        "registeredName": "PHYSIOMER® Baby Mouche Bébé",
+        "categoryTag": "Dispositif médical — Aspirateur nasal",
+        "packaging": "Coffret mouche-bébé + 5 filtres hygiéniques",
+        "targetAudience": "Nouveau-nés et nourrissons dès la naissance",
+        "boxMentions": [
+          "Embout très souple",
+          "Sans Bisphénol A",
+          "+ 5 filtres protecteurs"
+        ],
+        "description": "Aspirateur nasal ergonomique et hygiénique à embout très souple, livré avec 5 filtres protecteurs pour aspirer en douceur les sécrétions nasales des nourrissons.",
+        "image": "/images/products/orl/Physiomer_Mouche_BB.png",
+        "catalogStatus": "complete",
+        "sourceLabel": "physiomer.com",
+        "highlights": [
+          "Aspire en douceur et élimine les mucosités épaisses chez le nourrisson qui ne sait pas se moucher",
+          "Facilite la respiration, l'alimentation et le sommeil du bébé",
+          "Embout nasal très souple adapté aux narines fragiles, sans Bisphénol A",
+          "Filtres hygiéniques jetables garantissant une utilisation saine"
+        ],
+        "posology": "Utiliser idéalement après un lavage nasal (Physiomer Baby Mist ou Unidoses) pour fluidifier les sécrétions, puis aspirer délicatement par l'embout buccal.",
+        "precautions": "Remplacer le filtre protecteur et laver soigneusement l'embout à l'eau chaude savonneuse après chaque utilisation."
+      },
+      {
+        "slug": "flamilase-sirop",
+        "name": "Flamilase Sirop",
+        "registeredName": "FLAMILASE® Suspension buvable — Enfant",
+        "categoryTag": "Complément alimentaire — Apaisant pour gorge",
+        "activeIngredient": "À base de Bromélaïne et Sureau",
+        "packaging": "Flacon 125ml",
+        "targetAudience": "Enfants à partir de 2 ans",
+        "boxMentions": ["Sans Sucre - Sans Alcool"],
+        "description": "Suspension buvable apaisante pour la gorge à base de Bromélaïne et Sureau pour les enfants à partir de 2 ans.",
+        "image": "/images/products/douleur/Flamilase_Syrup.png",
+        "catalogStatus": "complete",
+        "catalogPage": 4,
+        "highlights": [
+          "Soulage les maux de gorge",
+          "Décongestionne le nez et les sinus",
+          "Minimise le risque d'otite",
+          "Réduit l'irritation des bronches"
+        ]
+      },
+      {
+        "slug": "flamilase-gelules",
+        "name": "Flamilase Gélules",
+        "registeredName": "FLAMILASE® Gélules — Grand enfant et adulte",
+        "categoryTag": "Complément alimentaire — Apaisant pour gorge",
+        "activeIngredient": "À base de Bromélaïne et Sureau",
+        "packaging": "Boîte de 10 gélules",
+        "targetAudience": "Grand enfant et adulte",
+        "description": "Gélules apaisantes pour la gorge à base de Bromélaïne et Sureau pour le grand enfant et l'adulte.",
+        "image": "/images/products/douleur/Flamilase_Gelules.png",
+        "catalogStatus": "complete",
+        "catalogPage": 4,
+        "highlights": [
+          "Soulage les maux de gorge",
+          "Décongestionne le nez et les sinus",
+          "Réduit l'irritation des bronches"
+        ]
+      },
+      {
+        "slug": "flamilase-nourrisson",
+        "name": "Flamilase Nourrisson",
+        "registeredName": "FLAMILASE® Suspension buvable — Nourrisson",
+        "categoryTag": "Complément alimentaire — Apaisant pour gorge",
+        "activeIngredient": "À base d'Échinacée et Sureau",
+        "packaging": "Flacon 125ml",
+        "targetAudience": "Nourrissons",
+        "boxMentions": ["Sans Sucre - Sans Alcool"],
+        "description": "Suspension buvable douce spécialement formulée pour les nourrissons à base d'Échinacée et Sureau.",
+        "image": "/images/products/douleur/Flamilase_Nourrisson.png",
+        "catalogStatus": "complete",
+        "catalogPage": 4,
+        "highlights": [
+          "Soulage les maux de gorges",
+          "Réduit les surinfections et les complications",
+          "Réduit l'intensité et la durée des fébricules"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maternite_fertilite",
+    "name": "Maternité & Pédiatrie",
+    "icon": "Baby",
+    "description": "Soutien nutritionnel et compléments de haute qualité pour accompagner la conception, la grossesse et la croissance de l'enfant.",
+    "gamme_image": "/images/gammes/maternite.png",
+    "products": [
+      {
+        "slug": "physiokid-d3",
+        "name": "Physiokid D3",
+        "description": "Vitamine D3 en gouttes pour nourrissons et jeunes enfants.",
+        "image": "/images/products/maternite_fertilite/Physiokid_D3.png",
+        "catalogStatus": "pending"
+      },
+      {
+        "slug": "physiokid-zinc",
+        "name": "Physiokid Zinc",
+        "description": "Zinc en gouttes pour soutenir les défenses immunitaires de l'enfant.",
+        "image": "/images/products/maternite_fertilite/Physiokid_Zinc.png",
+        "catalogStatus": "pending"
+      },
+      {
+        "slug": "bioferrum",
+        "name": "Bioferrum",
+        "registeredName": "Bioferrum®",
+        "categoryTag": "Complément alimentaire",
+        "activeIngredient": "Fer sur support acides aminés",
+        "packaging": "Boîte de 60 gélules",
+        "description": "Complément alimentaire de fer sur support d'acides aminés offrant une tolérance digestive maximale.",
+        "image": "/images/products/maternite_fertilite/Bioferrum.png",
+        "catalogStatus": "complete",
+        "catalogPage": 2,
+        "highlights": [
+          "Contribue à gérer les carences martiales",
+          "Aide à contrôler la fatigue chronique.",
+          "Une tolérance digestive maximale."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "douleur",
+    "name": "Douleur & Anti-inflammatoire",
+    "icon": "Zap",
+    "description": "Des solutions efficaces, rapides et ciblées pour apaiser l'inflammation et réduire la douleur.",
+    "gamme_image": "/images/gammes/douleur.png",
+    "products": [
+      {
+        "slug": "flamixen-gelule",
+        "name": "Flamixen Gélule",
+        "registeredName": "FLAMIXEN®",
+        "categoryTag": "Complément alimentaire",
+        "activeIngredient": "Bromélaïne 2500 UDG",
+        "packaging": "Boîte de 10 gélules",
+        "boxMentions": [
+          "Aide à gérer les réponses inflammatoires",
+          "Aide à soulager les douleurs"
+        ],
+        "description": "Complément alimentaire à base de Bromélaïne 2500 UDG aidant à gérer les réponses inflammatoires et soulager les douleurs.",
+        "image": "/images/products/douleur/Flamixen.png",
+        "catalogStatus": "complete",
+        "catalogPage": 2,
+        "highlights": [
+          "Aide à gérer des œdèmes post-opératoires.",
+          "Plaies ouvertes et brûlures",
+          "Ostéoarthrite"
+        ]
+      },
+      {
+        "slug": "umeplex-gelule",
+        "name": "Umeplex Gélule",
+        "registeredName": "Umeplex®",
+        "categoryTag": "Complément alimentaire — Décontractant musculaire",
+        "activeIngredient": "Uridine Monophosphate (100 mg par gélule)",
+        "packaging": "Boîte de 30 gélules",
+        "boxMentions": [
+          "Aide à apaiser les dorsalgies",
+          "Décontractant musculaire"
+        ],
+        "description": "Complément alimentaire à base d'Uridine Monophosphate aidant à apaiser les dorsalgies et les contractures musculaires.",
+        "image": "/images/products/douleur/Umeplex_Gelule.png",
+        "catalogStatus": "complete",
+        "catalogPage": 3,
+        "highlights": [
+          "Dorsalgies / Lumbago",
+          "Contractures musculaires",
+          "Douleurs neuropathiques"
+        ]
+      },
+      {
+        "slug": "umeplex-sirop",
+        "name": "Umeplex Sirop",
+        "registeredName": "Umeplex® — Suspension buvable",
+        "categoryTag": "Complément alimentaire — Décontractant musculaire",
+        "activeIngredient": "Uridine Monophosphate (100 mg par 15 ml)",
+        "packaging": "Flacon 150ml",
+        "boxMentions": [
+          "Aide à apaiser les dorsalgies",
+          "Décontractant musculaire"
+        ],
+        "description": "Suspension buvable à base d'Uridine Monophosphate pour apaiser les dorsalgies, contractures musculaires et douleurs neuropathiques.",
+        "image": "/images/products/douleur/Umeplex_Sirop.png",
+        "catalogStatus": "complete",
+        "catalogPage": 3,
+        "highlights": [
+          "Dorsalgies / Lumbago",
+          "Contractures musculaires",
+          "Douleurs neuropathiques"
+        ]
+      },
+      {
+        "slug": "bioscledyn",
+        "name": "Bioscledyn",
+        "registeredName": "Bioscledyn®",
+        "categoryTag": "Complément alimentaire — Confort articulaire",
+        "packaging": "Boîte de 30 gélules",
+        "description": "Complément alimentaire pour le confort articulaire avec une meilleure tolérance que les traitements médicamenteux.",
+        "image": "/images/products/douleur/Bioscledyn.png",
+        "catalogStatus": "complete",
+        "catalogPage": 2,
+        "highlights": [
+          "Arthroses du genou et de la hanche",
+          "Dorsalgies chroniques",
+          "Meilleure tolérance que les traitements médicamenteux."
+        ]
+      },
+      {
+        "slug": "vita-q10",
+        "name": "Vita Q10",
+        "registeredName": "Vita Q10®",
+        "categoryTag": "Complément alimentaire",
+        "activeIngredient": "Coenzyme Q10 100 mg",
+        "packaging": "Boîte de 30 gélules",
+        "description": "Complément alimentaire à base de Coenzyme Q10 (100 mg) indiqué dans les myopathies et neuromyopathies.",
+        "image": "/images/products/douleur/Vita_Q10.png",
+        "catalogStatus": "complete",
+        "catalogPage": 3,
+        "highlights": [
+          "Traitement et prévention des myopathies induites par les statines",
+          "Traitement et prévention des neuromyopathies de réanimation",
+          "Traitement des symptômes de la maladie de Parkinson",
+          "Traitement des neuromyopathies diabétiques"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gastro",
+    "name": "Gastro-Entérologie",
+    "icon": "FlaskConical",
+    "description": "Soulagement du transit, de l'acidité et des troubles digestifs fonctionnels.",
+    "gamme_image": "/images/gammes/gastro.png",
+    "products": [
+      {
+        "slug": "gavis-sachets",
+        "name": "Gavis Sachets",
+        "description": "Antiacide en sachets pour brûlures d'estomac et reflux.",
+        "image": "/images/products/gastro/Gavis.png",
+        "catalogStatus": "pending"
+      },
+      {
+        "slug": "diarfon",
+        "name": "Diarfon",
+        "registeredName": "Diarfon",
+        "categoryTag": "Complément alimentaire",
+        "packaging": "Boîte de 10 gélules",
+        "description": "Aide à contrôler et à réduire les symptômes de la diarrhée en formant une barrière protectrice sur la muqueuse intestinale.",
+        "image": "/images/products/gastro/Diarfon.png",
+        "catalogStatus": "complete",
+        "catalogPage": 3,
+        "highlights": [
+          "Forme une barrière protectrice sur la muqueuse intestinale.",
+          "Propriétés anti-inflammatoires et modulation du microbiote.",
+          "Aucun effet secondaire grave rapporté."
+        ]
+      },
+      {
+        "slug": "vomecta",
+        "name": "Vomecta",
+        "description": "Antiémétique naturel contre les nausées et vomissements.",
+        "image": "/images/products/gastro/Vomecta.png",
+        "catalogStatus": "pending"
+      }
+    ]
+  },
+  {
+    "id": "urologie",
+    "name": "Urologie & Prostate",
+    "icon": "Droplets",
+    "description": "Solutions ciblées pour le confort urinaire et la santé prostatique.",
+    "gamme_image": "/images/gammes/urologie.png",
+    "products": [
+      {
+        "slug": "prostatix",
+        "name": "Prostatix",
+        "registeredName": "Prostatix®",
+        "categoryTag": "Complément alimentaire — Fonctionnement normal de la prostate",
+        "activeIngredient": "Serenoa Repens (160 mg) & Urtica dioica (120 mg)",
+        "packaging": "Boîte de 60 gélules",
+        "description": "Complément alimentaire à base de Palmier de Floride (160 mg) et d'Ortie (120 mg) pour le fonctionnement normal de la prostate.",
+        "image": "/images/products/pediatrie/Prostatix.png",
+        "catalogStatus": "complete",
+        "catalogPage": 2,
+        "highlights": [
+          "Améliore l'IPSS",
+          "Améliore la qualité de vie",
+          "Mieux toléré à long terme"
+        ]
+      }
+    ]
+  }
+]

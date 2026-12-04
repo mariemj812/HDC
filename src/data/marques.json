@@ -1,0 +1,107 @@
+[
+  {
+    "id": "physiomer",
+    "name": "Physiomer",
+    "icon": "Droplets",
+    "description": "La solution naturelle de référence pour l'hygiène et le soin du nez. Efficacité prouvée avec 100% d'eau de mer naturelle.",
+    "gamme_image": "/images/marques/physiomer_bg.png",
+    "logo": "/images/marques/physiomer_logo.png",
+    "hero_product": "/images/products/orl/Physiomer_Jet_Normal.png",
+    "lab": {
+      "name": "Perrigo",
+      "logo": "/images/marques/perrigo_logo.png"
+    },
+    "links": {
+      "website": "https://www.physiomer.com",
+      "facebook": "https://www.facebook.com/physiomertunisie"
+    },
+    "footer_columns": [
+      {
+        "title": "Gammes",
+        "links": [
+          { "label": "Bébés", "url": "https://www.physiomer.com/fr/bebe/" },
+          { "label": "Enfants", "url": "https://www.physiomer.com/fr/enfants/" },
+          { "label": "Adultes", "url": "https://www.physiomer.com/fr/adultes/" }
+        ]
+      },
+      {
+        "title": "Usage",
+        "links": [
+          { "label": "Physiomer® en prévention", "url": "https://www.physiomer.com/fr/prevention/" },
+          { "label": "Physiomer® en traitement", "url": "https://www.physiomer.com/fr/traitement/" }
+        ]
+      },
+      {
+        "title": "À propos",
+        "links": [
+          { "label": "À propos de Physiomer®", "url": "https://www.physiomer.com/fr/notre-histoire/" },
+          { "label": "Où nous trouver", "url": "https://www.physiomer.com/fr/ou-nous-trouver/" },
+          { "label": "Privacy Notice", "url": "https://www.physiomer.com/privacy-2/" }
+        ]
+      }
+    ],
+    "regulatory_text": "Fabricant légal / Laboratoire de la Mer - France. Contact : Avenue du Général Patton, ZAC de la Madeleine, 35400 SAINT-MALO France. Ces dispositifs médicaux sont des produits de santé réglementés portant le marquage CE. Reportez-vous à la notice avant utilisation.",
+    "products": [
+      { "slug": "physiomer-bebe-confort", "name": "Physiomer Bébé Confort", "description": "Solution nasale douce pour le nourrisson dès la naissance.", "image": "/images/products/orl/Physiomer_Bebe_Confort.png" },
+      { "slug": "physiomer-eucalyptus", "name": "Physiomer Eucalyptus", "description": "Spray nasal à l'eucalyptus pour libérer les voies respiratoires.", "image": "/images/products/orl/Physiomer_Eucalyptus.png" },
+      { "slug": "physiomer-hypertonique", "name": "Physiomer Hypertonique", "description": "Solution hypertonique pour décongestionnement rapide et efficace.", "image": "/images/products/orl/Physiomer_Hypertonique.png" },
+      { "slug": "physiomer-jet-normal", "name": "Physiomer Jet Normal", "description": "Spray nasal à jet continu pour nettoyage quotidien.", "image": "/images/products/orl/Physiomer_Jet_Normal.png" },
+      { "slug": "physiomer-jet-fort", "name": "Physiomer Jet Fort", "description": "Spray nasal à jet puissant pour les congestions sévères.", "image": "/images/products/orl/Physiomer_Jet_Fort.png" },
+      { "slug": "physiomer-unidoses", "name": "Physiomer Unidoses", "description": "Unidoses stériles pratiques pour les déplacements.", "image": "/images/products/orl/Physiomer_Unidoses.png" },
+      { "slug": "physiomer-mouche-bebe", "name": "Physiomer Mouche Bébé", "description": "Mouche-bébé doux et hygiénique pour dégager le nez des nourrissons.", "image": "/images/products/orl/Physiomer_Mouche_BB.png" }
+    ]
+  },
+  {
+    "id": "toumix",
+    "name": "Toumix",
+    "icon": "Wind",
+    "description": "Une gamme complète de sirops pectoraux à base d'extraits naturels pour soulager efficacement la toux de toute la famille.",
+    "gamme_image": "https://toumix.tn/wp-content/uploads/2025/09/Untitled-Project.jpg",
+    "hero_product": "/images/products/orl/Toumix_Adulte.png",
+    "lab": {
+      "name": "Laboratoires HDC Pharma",
+      "logo": ""
+    },
+    "links": {
+      "website": "https://toumix.tn/",
+      "facebook": "https://www.facebook.com/toumix.tn",
+      "instagram": "https://www.instagram.com/hdc.pharma/"
+    },
+    "footer_columns": [
+      {
+        "title": "La Marque",
+        "links": [
+          { "label": "Produit Toumix", "url": "https://toumix.tn/produit-toumix/" },
+          { "label": "Notre Histoire", "url": "https://toumix.tn/histoire/" },
+          { "label": "Blog Santé", "url": "https://toumix.tn/blog/" }
+        ]
+      },
+      {
+        "title": "Conseils",
+        "links": [
+          { "label": "Comprendre la Toux", "url": "https://toumix.tn/toux/" },
+          { "label": "Contactez-nous", "url": "https://toumix.tn/contact-2/" }
+        ]
+      }
+    ],
+    "regulatory_text": "Distribué par HDC Pharma. Lot Nour, sur GP1, Mégrine, Ben Arous, Tunisia. Contact : mktdigital.hdc@gmail.com. Reportez-vous à la notice avant utilisation.",
+    "products": [
+      { "slug": "toumix-adulte", "name": "Toumix Adulte", "description": "Sirop pectoral à base de plantes pour l'adulte.", "image": "/images/products/orl/Toumix_Adulte.png" },
+      { "slug": "toumix-enfant", "name": "Toumix Enfant", "description": "Sirop pectoral naturel adapté aux enfants.", "image": "/images/products/orl/Toumix_Enfant.png" },
+      { "slug": "toumix-sans-sucre", "name": "Toumix Sans Sucre", "description": "Sirop pectoral sans sucre pour les diabétiques.", "image": "/images/products/orl/Toumix_Sans_Sucre.png" }
+    ]
+  },
+  {
+    "id": "flamilase",
+    "name": "Flamilase",
+    "icon": "Activity",
+    "description": "Des solutions mucolytiques et anti-inflammatoires performantes pour faciliter la respiration et soulager les voies respiratoires.",
+    "gamme_image": "/images/marques/flamilase.png",
+    "hero_product": "/images/products/douleur/Flamilase_Syrup.png",
+    "products": [
+      { "slug": "flamilase-sirop", "name": "Flamilase Sirop", "description": "Sirop apaisant pour la gorge pour les enfants à partir de 2 ans.", "image": "/images/products/douleur/Flamilase_Syrup.png" },
+      { "slug": "flamilase-gelules", "name": "Flamilase Gélules", "description": "Gélules apaisantes pour la gorge pour grand enfant et adulte.", "image": "/images/products/douleur/Flamilase_Gelules.png" },
+      { "slug": "flamilase-nourrisson", "name": "Flamilase Nourrisson", "description": "Suspension buvable douce spécialement formulée pour les nourrissons.", "image": "/images/products/douleur/Flamilase_Nourrisson.png" }
+    ]
+  }
+]

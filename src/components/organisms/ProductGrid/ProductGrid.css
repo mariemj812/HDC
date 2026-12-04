@@ -1,0 +1,25 @@
+.gammes-section {
+  background: var(--surface);
+  position: relative;
+  z-index: 10;
+}
+
+.gammes-header {
+  max-width: 700px;
+  margin: 0 auto 4rem auto;
+}
+
+.gammes-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.gammes-header p {
+  font-size: 1.125rem;
+}
+
+.gammes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}

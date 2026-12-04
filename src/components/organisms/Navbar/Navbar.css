@@ -1,0 +1,151 @@
+/* ─── FONT ─── */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  padding: 1.25rem 0;
+}
+
+.navbar.scrolled {
+  padding: 0.875rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 24px rgba(0, 48, 135, 0.08);
+}
+
+/* ─── Container ─── */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ─── Logo ─── */
+.nav-logo {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-logo-img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* ─── Desktop Nav ─── */
+.nav-desktop {
+  display: none;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  color: var(--text-main, #1e293b);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+  padding: 0.25rem 0;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-blue, #003087);
+  border-radius: 2px;
+  transition: width 0.25s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.nav-link:hover,
+.nav-link.active,
+.nav-link:focus {
+  color: var(--primary-blue, #003087);
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Bouton CTA */
+.nav-cta {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+/* ─── Mobile Toggle ─── */
+.nav-mobile-toggle {
+  display: block;
+  background: none;
+  border: none;
+  color: var(--text-main, #1e293b);
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+/* ─── Mobile Menu ─── */
+.nav-mobile-menu {
+  position: absolute;
+  top: 100%;
+  left: 0; right: 0;
+  padding: 1.5rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+  box-shadow: 0 16px 40px rgba(0, 48, 135, 0.12);
+}
+
+.nav-mobile-link {
+  text-decoration: none;
+  color: var(--text-main, #1e293b);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.875rem 0;
+  border-bottom: 1px solid rgba(0, 48, 135, 0.08);
+  transition: color 0.2s;
+}
+
+.nav-mobile-link:hover,
+.nav-mobile-link.active {
+  color: var(--primary-blue, #003087);
+}
+
+.nav-mobile-menu .btn {
+  margin-top: 1.25rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ─── Responsive ─── */
+@media (min-width: 768px) {
+  .nav-desktop {
+    display: flex;
+  }
+  .nav-mobile-toggle {
+    display: none;
+  }
+}

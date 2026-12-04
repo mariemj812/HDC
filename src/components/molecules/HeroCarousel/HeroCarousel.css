@@ -1,0 +1,60 @@
+.hero-glass-card {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  border-radius: 2rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.hero-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background: var(--bg-color);
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.floating-element {
+  position: absolute;
+  z-index: 10;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: var(--shadow-lg);
+  animation: float 6s ease-in-out infinite;
+}
+
+.float-1 {
+  top: 10%;
+  left: -2rem;
+  animation-delay: 0s;
+}
+
+.float-2 {
+  bottom: 20%;
+  right: -2rem;
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+@media (max-width: 992px) {
+  .hero-glass-card {
+    height: 400px;
+  }
+  .float-1 { left: -1rem; }
+  .float-2 { right: -1rem; }
+}
