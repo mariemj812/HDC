@@ -34,8 +34,8 @@ export async function POST(request) {
       );
     }
 
-    const smtpUser = process.env.SMTP_USER || RECIPIENT_EMAIL;
-    const smtpPass = process.env.SMTP_PASS;
+    const smtpUser = (process.env.SMTP_USER || RECIPIENT_EMAIL).trim();
+    const smtpPass = (process.env.SMTP_PASS || '').replace(/\s+/g, '');
 
     if (!smtpPass) {
       return NextResponse.json(
@@ -45,7 +45,10 @@ export async function POST(request) {
     }
 
     const transporter = nodemailer.createTransport({
-      service: 'gmail',
+      host: 'smtp.gmail.com',
+      port: 465,
+      secure: true,
+      connectionTimeout: 10000,
       auth: {
         user: smtpUser,
         pass: smtpPass,
@@ -74,8 +77,10 @@ export async function POST(request) {
     return NextResponse.json({ success: true });
   } catch (error) {
     console.error('Contact API error:', error);
+    const detail = error?.code ? ` (${error.code})` : '';
+    const msg = error?.response || error?.message || "Erreur lors de l'envoi du message.";
     return NextResponse.json(
-      { error: "Erreur lors de l'envoi du message. Veuillez réessayer." },
+      { error: `Erreur lors de l'envoi${detail}: ${msg}` },
       { status: 500 }
     );
   }
