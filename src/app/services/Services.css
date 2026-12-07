@@ -247,14 +247,12 @@
 .cta-box h2 {
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 900;
-  color: #0a2463;
   margin-bottom: 1.5rem;
 }
 
 .cta-box p {
   font-size: 1.25rem;
-  color: #ffffff;
-  opacity: 1;
+  opacity: 0.9;
   margin-bottom: 3rem;
   max-width: 600px;
   margin-left: auto;
