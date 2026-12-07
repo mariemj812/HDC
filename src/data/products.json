@@ -9,23 +9,61 @@
       {
         "slug": "calmofta-collyre",
         "name": "Calmofta Collyre",
-        "description": "Collyre apaisant pour les yeux irrités et rouges.",
+        "registeredName": "CALMOFTA®",
+        "categoryTag": "Solution ophtalmique",
+        "packaging": "Flacon 8 ml",
+        "boxMentions": [
+          "Rougeur",
+          "Fatigue Oculaire",
+          "Laboratoire YUNOVA"
+        ],
+        "description": "Solution ophtalmique apaisante indiquée en cas de rougeur, fatigue oculaire et port de lentilles de contact.",
         "image": "/images/products/ophtalmologie/Calmofta.png",
-        "catalogStatus": "pending"
+        "catalogStatus": "complete",
+        "highlights": [
+          "Fatigue Oculaire",
+          "Port de lentilles de contact",
+          "Hyperhémies conjonctivales"
+        ]
       },
       {
         "slug": "duofta",
         "name": "Duofta",
-        "description": "Capsules à double action pour la nutrition oculaire.",
+        "registeredName": "Duofta®",
+        "categoryTag": "Complément alimentaire — Maintien d'une vision normale",
+        "activeIngredient": "Oméga 3, Lutéine, Zéaxanthine, Vitamines B, C, D, E et Zinc",
+        "packaging": "Boîte de 30 capsules",
+        "boxMentions": [
+          "1 capsule / jour",
+          "Laboratoire YUNOVA"
+        ],
+        "description": "Complément alimentaire à base d'Oméga 3, Lutéine, Zéaxanthine, Vitamines B, C, D, E et Zinc aidant au maintien d'une vision normale.",
         "image": "/images/products/ophtalmologie/Duofta.png",
-        "catalogStatus": "pending"
+        "catalogStatus": "complete",
+        "highlights": [
+          "Ralentit la progression de la DMLA.",
+          "Composition des ingrédients conformes aux dernières recommandations internationales."
+        ],
+        "posology": "1 capsule / jour."
       },
       {
         "slug": "viscodrop-collyre",
         "name": "Viscodrop Collyre",
-        "description": "Larmes artificielles viscoélastiques à longue durée d'action.",
+        "registeredName": "VISCODROP®",
+        "categoryTag": "Solution ophtalmique lubrifiante",
+        "activeIngredient": "Hyaluronate de sodium réticulé 0,30 %",
+        "packaging": "Flacon 8 ml",
+        "boxMentions": [
+          "Acide hyaluronique réticulé 0,30 %",
+          "Laboratoire YUNOVA"
+        ],
+        "description": "Solution ophtalmique lubrifiante à base d'hyaluronate de sodium réticulé 0,30 % pour le traitement de la sècheresse oculaire.",
         "image": "/images/products/ophtalmologie/Viscodrop.png",
-        "catalogStatus": "pending"
+        "catalogStatus": "complete",
+        "highlights": [
+          "Substitut lacrymal à base d'acide hyaluronique",
+          "Traitement de la sècheresse oculaire modérée et sévère"
+        ]
       },
       {
         "slug": "vitrofta",
@@ -444,16 +482,47 @@
       {
         "slug": "physiokid-d3",
         "name": "Physiokid D3",
-        "description": "Vitamine D3 en gouttes pour nourrissons et jeunes enfants.",
+        "registeredName": "PhysioKid® — Vitamine D3",
+        "categoryTag": "Complément alimentaire — Flacon compte-goutte",
+        "activeIngredient": "Vitamine D3",
+        "packaging": "Flacon 30ml",
+        "targetAudience": "Nourrissons et enfants",
+        "boxMentions": [
+          "Goût neutre",
+          "Sans gluten",
+          "Sans lactose",
+          "Sans OGM"
+        ],
+        "description": "Vitamine D3 en flacon compte-goutte au goût neutre contribuant à l'absorption du calcium et du phosphore et au fonctionnement normal du système immunitaire.",
         "image": "/images/products/maternite_fertilite/Physiokid_D3.png",
-        "catalogStatus": "pending"
+        "catalogStatus": "complete",
+        "highlights": [
+          "Métabolisme osseux",
+          "Infections respiratoires",
+          "Renforce l'immunité"
+        ]
       },
       {
         "slug": "physiokid-zinc",
         "name": "Physiokid Zinc",
-        "description": "Zinc en gouttes pour soutenir les défenses immunitaires de l'enfant.",
+        "registeredName": "PhysioKid® — Zinc",
+        "categoryTag": "Complément alimentaire — Suspension buvable",
+        "activeIngredient": "Zinc & Vitamine C",
+        "packaging": "Flacon 125ml",
+        "targetAudience": "Nourrissons et enfants",
+        "boxMentions": [
+          "Arôme framboise",
+          "Sans gluten",
+          "Sans alcool"
+        ],
+        "description": "Suspension buvable au Zinc et Vitamine C (arôme framboise), essentielle dans la prise en charge de la diarrhée aiguë et pour soutenir l'immunité et la croissance.",
         "image": "/images/products/maternite_fertilite/Physiokid_Zinc.png",
-        "catalogStatus": "pending"
+        "catalogStatus": "complete",
+        "highlights": [
+          "Immunité - Croissance",
+          "Infection respiratoire",
+          "Gastro-entérite aiguë"
+        ]
       },
       {
         "slug": "bioferrum",
@@ -590,9 +659,21 @@
       {
         "slug": "gavis-sachets",
         "name": "Gavis Sachets",
-        "description": "Antiacide en sachets pour brûlures d'estomac et reflux.",
+        "registeredName": "GAVIS® — Suspension buvable",
+        "categoryTag": "Complément alimentaire — Confort digestif",
+        "packaging": "Boîte de 14 sachets & Flacon 125ml",
+        "boxMentions": [
+          "Goût menthe",
+          "14 sachets x 10 ml / Flacon 125 ml"
+        ],
+        "description": "Suspension buvable goût menthe contribuant à soulager les brûlures d'estomac, l'acidité gastrique, le reflux gastro-œsophagien et l'inconfort digestif.",
         "image": "/images/products/gastro/Gavis.png",
-        "catalogStatus": "pending"
+        "catalogStatus": "complete",
+        "highlights": [
+          "Empêche les remontées acides réduisant ainsi les symptômes du RGO",
+          "Soulage rapidement les brûlures d'estomac.",
+          "Contribue à soulager l'acidité gastrique et l'inconfort digestif"
+        ]
       },
       {
         "slug": "diarfon",
@@ -613,9 +694,21 @@
       {
         "slug": "vomecta",
         "name": "Vomecta",
-        "description": "Antiémétique naturel contre les nausées et vomissements.",
+        "registeredName": "VOMECTA® — Suspension buvable",
+        "categoryTag": "Complément alimentaire",
+        "packaging": "Flacon 125ml",
+        "boxMentions": [
+          "Saveur citron",
+          "Sans colorant / Sans alcool"
+        ],
+        "description": "Suspension buvable saveur citron, sans colorant ni alcool, contre les vomissements, les nausées et le mal des transports.",
         "image": "/images/products/gastro/Vomecta.png",
-        "catalogStatus": "pending"
+        "catalogStatus": "complete",
+        "highlights": [
+          "Vomissement",
+          "Mal des transports",
+          "Confort digestif"
+        ]
       }
     ]
   },
