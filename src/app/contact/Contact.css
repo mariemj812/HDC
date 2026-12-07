@@ -165,6 +165,18 @@
   background: #10b981;
 }
 
+.submit-btn.error {
+  background: #ef4444;
+}
+
+.form-error {
+  margin: 0;
+  color: #dc2626;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+}
+
 @media (max-width: 1024px) {
   .contact-grid {
     grid-template-columns: 1fr;

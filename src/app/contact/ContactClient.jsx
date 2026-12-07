@@ -6,8 +6,9 @@ import './Contact.css';
 
 const ContactClient = () => {
   const [status, setStatus] = useState('');
+  const [errorMessage, setErrorMessage] = useState('');
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     const form = e.currentTarget;
     const name = form.elements.name.value.trim();
@@ -17,16 +18,42 @@ const ContactClient = () => {
       subjectSelect.options[subjectSelect.selectedIndex]?.text || subjectSelect.value;
     const message = form.elements.message.value.trim();
 
-    const mailSubject = `[Site HDC] ${subjectLabel} - ${name}`;
-    const mailBody = `Nom : ${name}\nEmail : ${email}\nSujet : ${subjectLabel}\n\nMessage :\n${message}`;
-    const mailtoUrl = `mailto:mktdigital.hdc@gmail.com?subject=${encodeURIComponent(
-      mailSubject
-    )}&body=${encodeURIComponent(mailBody)}`;
+    setStatus('sending');
+    setErrorMessage('');
 
-    window.location.href = mailtoUrl;
-    setStatus('success');
-    form.reset();
-    setTimeout(() => setStatus(''), 3000);
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/mktdigital.hdc@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          _replyto: email,
+          sujet: subjectLabel,
+          message,
+          _subject: `[Site HDC] ${subjectLabel} - ${name}`,
+          _template: 'table',
+          _captcha: 'false',
+        }),
+      });
+
+      const data = await response.json();
+      if (!response.ok || (data.success !== true && data.success !== 'true')) {
+        throw new Error(data.message || "Erreur lors de l'envoi du message.");
+      }
+
+      setStatus('success');
+      form.reset();
+      setTimeout(() => setStatus(''), 4000);
+    } catch (err) {
+      setStatus('error');
+      setErrorMessage(
+        err?.message || "Impossible d'envoyer le message. Veuillez réessayer."
+      );
+    }
   };
 
   return (
@@ -105,6 +132,12 @@ const ContactClient = () => {
                  status === 'success' ? 'Message envoyé !' : 
                  <>Envoyer le message <Send size={18} /></>}
               </button>
+
+              {status === 'error' && errorMessage && (
+                <p className="form-error" role="alert">
+                  {errorMessage}
+                </p>
+              )}
             </form>
           </div>
         </div>
