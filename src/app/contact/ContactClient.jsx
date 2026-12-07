@@ -22,27 +22,22 @@ const ContactClient = () => {
     setErrorMessage('');
 
     try {
-      const response = await fetch('https://formsubmit.co/ajax/mktdigital.hdc@gmail.com', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          Accept: 'application/json',
         },
         body: JSON.stringify({
           name,
           email,
-          _replyto: email,
-          sujet: subjectLabel,
+          subject: subjectLabel,
           message,
-          _subject: `[Site HDC] ${subjectLabel} - ${name}`,
-          _template: 'table',
-          _captcha: 'false',
         }),
       });
 
       const data = await response.json();
-      if (!response.ok || (data.success !== true && data.success !== 'true')) {
-        throw new Error(data.message || "Erreur lors de l'envoi du message.");
+      if (!response.ok || !data.success) {
+        throw new Error(data.error || "Erreur lors de l'envoi du message.");
       }
 
       setStatus('success');
