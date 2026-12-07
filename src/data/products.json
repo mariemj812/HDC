@@ -683,6 +683,23 @@
           "Traitement des symptômes de la maladie de Parkinson",
           "Traitement des neuromyopathies diabétiques"
         ]
+      },
+      {
+        "slug": "pulvoskin",
+        "name": "Pulvoskin",
+        "registeredName": "PULVOSKIN — Spray Poudre",
+        "categoryTag": "Dispositif médical — Cicatrisation des plaies (SCX Technology)",
+        "packaging": "Spray 150 ml",
+        "description": "Spray poudre à technologie SCX à action antibactérienne, antiseptique, cicatrisante rapide et protectrice pour le traitement des lésions cutanées bénignes et sérieuses.",
+        "image": "/images/products/douleur/Pulvoskin.png",
+        "catalogStatus": "complete",
+        "highlights": [
+          "Action antibactérienne et antiseptique",
+          "Action cicatrisante rapide",
+          "Action protectrice",
+          "Lésions cutanées bénignes : abrasions, plaies mineures, irritations, eczéma, érythèmes fessiers, érythème solaire, brûlures superficielles",
+          "Lésions cutanées sérieuses : plaies opératoires, ulcères veineux, escarres, érythèmes des plis, pied diabétique, pied athlétique, candidose cutanée, macérations"
+        ]
       }
     ]
   },

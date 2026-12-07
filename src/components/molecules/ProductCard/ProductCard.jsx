@@ -25,7 +25,6 @@ const ProductCard = ({ product, index = 0 }) => {
             src={enriched.image}
             alt={enriched.name}
             className="product-card-img"
-            style={enriched.name === 'Physiomer Unidoses' ? { maxHeight: '100px' } : {}}
             onError={(e) => {
               e.target.onerror = null;
               e.target.src = 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80';
