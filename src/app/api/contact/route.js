@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 
-const RECIPIENT_EMAIL = 'mktdigital.hdc@gmail.com';
+const RECIPIENT_EMAIL = (process.env.CONTACT_TO || 'contact@hdcpharma.com').trim();
 
 function escapeHtml(value) {
   return String(value)
