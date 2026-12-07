@@ -9,13 +9,24 @@ const ContactClient = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    setStatus('sending');
-    
-    // Simulation d'envoi
-    setTimeout(() => {
-      setStatus('success');
-      e.target.reset();
-    }, 1500);
+    const form = e.currentTarget;
+    const name = form.elements.name.value.trim();
+    const email = form.elements.email.value.trim();
+    const subjectSelect = form.elements.subject;
+    const subjectLabel =
+      subjectSelect.options[subjectSelect.selectedIndex]?.text || subjectSelect.value;
+    const message = form.elements.message.value.trim();
+
+    const mailSubject = `[Site HDC] ${subjectLabel} - ${name}`;
+    const mailBody = `Nom : ${name}\nEmail : ${email}\nSujet : ${subjectLabel}\n\nMessage :\n${message}`;
+    const mailtoUrl = `mailto:mktdigital.hdc@gmail.com?subject=${encodeURIComponent(
+      mailSubject
+    )}&body=${encodeURIComponent(mailBody)}`;
+
+    window.location.href = mailtoUrl;
+    setStatus('success');
+    form.reset();
+    setTimeout(() => setStatus(''), 3000);
   };
 
   return (
