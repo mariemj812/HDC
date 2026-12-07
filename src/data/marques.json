@@ -88,7 +88,9 @@
     "products": [
       { "slug": "toumix-adulte", "name": "Toumix Adulte", "description": "Sirop pectoral à base de plantes pour l'adulte.", "image": "/images/products/orl/Toumix_Adulte.png" },
       { "slug": "toumix-enfant", "name": "Toumix Enfant", "description": "Sirop pectoral naturel adapté aux enfants.", "image": "/images/products/orl/Toumix_Enfant.png" },
-      { "slug": "toumix-sans-sucre", "name": "Toumix Sans Sucre", "description": "Sirop pectoral sans sucre pour les diabétiques.", "image": "/images/products/orl/Toumix_Sans_Sucre.png" }
+      { "slug": "toumix-sans-sucre", "name": "Toumix Sans Sucre", "description": "Sirop pectoral sans sucre pour les diabétiques.", "image": "/images/products/orl/Toumix_Sans_Sucre.png" },
+      { "slug": "toumix-lierre", "name": "Toumix Lierre", "description": "Suspension buvable au lierre pour faciliter l'expectoration et fluidifier le mucus.", "image": "/images/products/orl/Toumix_Lierre.png" },
+      { "slug": "toumix-sachets", "name": "Toumix Sachets", "description": "Suspension buvable en sachets pratiques et nomades pour apaiser la toux.", "image": "/images/products/orl/Toumix_Sachets.png" }
     ]
   },
   {

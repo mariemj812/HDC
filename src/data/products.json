@@ -234,6 +234,43 @@
         ]
       },
       {
+        "slug": "toumix-lierre",
+        "name": "Toumix Lierre",
+        "registeredName": "TOUMIX® LIERRE — Suspension buvable",
+        "categoryTag": "Complément alimentaire — Aide à apaiser la toux",
+        "activeIngredient": "Extrait de Lierre",
+        "packaging": "Flacon 125ml",
+        "targetAudience": "Adultes et enfants",
+        "description": "Suspension buvable au lierre pour faciliter l'expectoration, apaiser l'irritation et fluidifier le mucus.",
+        "image": "/images/products/orl/Toumix_Lierre.png",
+        "catalogStatus": "complete",
+        "catalogPage": 5,
+        "highlights": [
+          "Facilite l'expectoration",
+          "Apaise l'irritation",
+          "Fluidifie le mucus"
+        ]
+      },
+      {
+        "slug": "toumix-sachets",
+        "name": "Toumix Sachets",
+        "registeredName": "TOUMIX® SACHETS — Suspension buvable",
+        "categoryTag": "Complément alimentaire — Aide à apaiser la toux",
+        "activeIngredient": "Helichrysum - Grindelia - Plantain - Propolis",
+        "packaging": "Boîte de 12 sachets de 10 ml",
+        "targetAudience": "À partir de 1 an",
+        "boxMentions": ["Sans Gluten - Sans Alcool"],
+        "description": "Suspension buvable en sachets pratiques et nomades pour calmer l'irritation et dégager le mucus et les sécrétions.",
+        "image": "/images/products/orl/Toumix_Sachets.png",
+        "catalogStatus": "complete",
+        "catalogPage": 5,
+        "highlights": [
+          "Pratique et Nomade",
+          "Calme l'irritation",
+          "Dégage le mucus."
+        ]
+      },
+      {
         "slug": "physiomer-bebe-confort",
         "name": "Physiomer Bébé Confort",
         "registeredName": "PHYSIOMER® Baby Mist — Bébé Confort",
