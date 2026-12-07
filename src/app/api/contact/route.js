@@ -34,20 +34,26 @@ export async function POST(request) {
       );
     }
 
-    const smtpUser = (process.env.SMTP_USER || RECIPIENT_EMAIL).trim();
-    const smtpPass = (process.env.SMTP_PASS || '').replace(/\s+/g, '');
+    const smtpUser = (process.env.SMTP_USER || '').trim();
+    const rawPass = (process.env.SMTP_PASS || '').trim();
 
-    if (!smtpPass) {
+    if (!smtpUser || !rawPass) {
       return NextResponse.json(
-        { error: 'Le service email n’est pas encore configuré sur le serveur (SMTP_PASS manquant).' },
+        { error: 'Le service email n’est pas encore configuré sur le serveur (SMTP_USER / SMTP_PASS manquant).' },
         { status: 500 }
       );
     }
 
+    const smtpHost =
+      (process.env.SMTP_HOST || '').trim() ||
+      (smtpUser.toLowerCase().endsWith('@gmail.com') ? 'smtp.gmail.com' : 'smtp.hostinger.com');
+    const smtpPort = Number(process.env.SMTP_PORT) || 465;
+    const smtpPass = smtpHost === 'smtp.gmail.com' ? rawPass.replace(/\s+/g, '') : rawPass;
+
     const transporter = nodemailer.createTransport({
-      host: 'smtp.gmail.com',
-      port: 465,
-      secure: true,
+      host: smtpHost,
+      port: smtpPort,
+      secure: smtpPort === 465,
       connectionTimeout: 10000,
       auth: {
         user: smtpUser,
