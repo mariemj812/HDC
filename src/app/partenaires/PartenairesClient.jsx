@@ -3,40 +3,10 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ExternalLink, Globe, FlaskConical, Heart, Shield, Leaf, Building2, CheckCircle2 } from 'lucide-react';
+import { ExternalLink, Globe, Heart, Shield, CheckCircle2 } from 'lucide-react';
 import './Partenaires.css';
 
 const partenaires = [
-  {
-    id: 'havea',
-    name: 'Havea',
-    logo: '/images/partenaires/havea.png',
-    icon: Leaf,
-    color: '#005b52',
-    bg: 'rgba(0, 91, 82, 0.05)',
-    country: 'France',
-    flag: '🇫🇷',
-    url: 'https://www.havea.fr',
-    tagline: 'Leader européen des compléments alimentaires naturels',
-    description:
-      'Havea Group est l\'un des leaders européens de la nutrition santé et des compléments alimentaires. Le groupe s\'engage à proposer des solutions naturelles, formulées avec rigueur scientifique.',
-    gammes: ['Compléments alimentaires', 'Nutrition santé', 'Bien-être'],
-  },
-  {
-    id: 'yunova',
-    name: 'Yunova',
-    logo: '/images/partenaires/yunova.png',
-    icon: FlaskConical,
-    color: '#000000',
-    bg: 'rgba(0, 0, 0, 0.04)',
-    country: 'France',
-    flag: '🇫🇷',
-    url: 'https://www.yunova-pharma.com',
-    tagline: 'Laboratoire spécialisé en ophtalmologie et ORL',
-    description:
-      'Yunova Pharma est un laboratoire pharmaceutique français spécialisé dans les solutions ophtalmologiques et ORL de haute technologie.',
-    gammes: ['Ophtalmologie', 'ORL', 'Dispositifs médicaux'],
-  },
   {
     id: 'perrigo',
     name: 'Perrigo',
