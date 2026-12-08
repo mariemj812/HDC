@@ -252,7 +252,8 @@
 
 .cta-box p {
   font-size: 1.25rem;
-  opacity: 0.9;
+  opacity: 1;
+  color: white;
   margin-bottom: 3rem;
   max-width: 600px;
   margin-left: auto;
