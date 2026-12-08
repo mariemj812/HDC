@@ -43,6 +43,22 @@ const allProducts = productsData.flatMap((gamme) =>
 
 const productBySlug = new Map(allProducts.map((p) => [p.slug, p]));
 
+const enrichedGammes = productsData.map((gamme) => {
+  const ownProducts = (gamme.products || []).map((p) => {
+    const slug = p.slug || slugifyProductName(p.name);
+    return productBySlug.get(slug) || p;
+  });
+  const ownSlugs = new Set(ownProducts.map((p) => p.slug || slugifyProductName(p.name)));
+  const sharedProducts = (gamme.sharedProductSlugs || [])
+    .map((slug) => productBySlug.get(slug))
+    .filter((p) => p && !ownSlugs.has(p.slug));
+
+  return {
+    ...gamme,
+    products: [...ownProducts, ...sharedProducts],
+  };
+});
+
 /**
  * Returns the canonical URL slug for any product object.
  */
@@ -81,8 +97,15 @@ export function getRelatedProducts(product, limit = 4) {
 }
 
 /**
- * Returns all gammes with enriched product slugs.
+ * Returns all gammes with enriched and shared products included.
  */
 export function getAllGammes() {
-  return productsData;
+  return enrichedGammes;
+}
+
+/**
+ * Looks up a single gamme (including its shared products) by id.
+ */
+export function getGammeById(id) {
+  return enrichedGammes.find((g) => g.id === id) || null;
 }

@@ -4,8 +4,10 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import GammeCard from '../../molecules/GammeCard/GammeCard';
 import { staggerContainer, popIn } from '../../../design-system/animations';
-import gammesData from '../../../data/products.json';
+import { getAllGammes } from '../../../data/catalog';
 import './ProductGrid.css';
+
+const gammesData = getAllGammes();
 
 const ProductGrid = () => {
   return (

@@ -515,6 +515,14 @@
     "icon": "Baby",
     "description": "Soutien nutritionnel et compléments de haute qualité pour accompagner la conception, la grossesse et la croissance de l'enfant.",
     "gamme_image": "/images/gammes/maternite.png",
+    "sharedProductSlugs": [
+      "physiomer-bebe-confort",
+      "physiomer-mouche-bebe",
+      "physiomer-unidoses",
+      "toumix-enfant",
+      "flamilase-sirop",
+      "flamilase-nourrisson"
+    ],
     "products": [
       {
         "slug": "physiokid-d3",
