@@ -241,6 +241,7 @@
   border-radius: 3rem;
   text-align: center;
   color: white;
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-teal));
   box-shadow: 0 20px 50px rgba(2, 132, 199, 0.2);
 }
 
