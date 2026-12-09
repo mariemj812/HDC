@@ -4,7 +4,7 @@
     "name": "Ophtalmologie",
     "icon": "Eye",
     "description": "Solutions expertes pour le soin, l'hydratation et le confort quotidien de vos yeux.",
-    "gamme_image": "/images/gammes/ophtalmologie.png",
+    "gamme_image": "/images/gammes/ophtalmologie.jpg",
     "products": [
       {
         "slug": "calmofta-collyre",
@@ -108,7 +108,7 @@
     "name": "ORL & Sphère Respiratoire",
     "icon": "Wind",
     "description": "Traitements doux et naturels pour dégager les voies respiratoires et apaiser la gorge.",
-    "gamme_image": "/images/gammes/orl.png",
+    "gamme_image": "/images/gammes/orl.jpg",
     "products": [
       {
         "slug": "angiflash",
@@ -514,7 +514,7 @@
     "name": "Maternité & Pédiatrie",
     "icon": "Baby",
     "description": "Soutien nutritionnel et compléments de haute qualité pour accompagner la conception, la grossesse et la croissance de l'enfant.",
-    "gamme_image": "/images/gammes/maternite.png",
+    "gamme_image": "/images/gammes/maternite.jpg",
     "sharedProductSlugs": [
       "physiomer-bebe-confort",
       "physiomer-mouche-bebe",
@@ -593,7 +593,7 @@
     "name": "Douleur & Anti-inflammatoire",
     "icon": "Zap",
     "description": "Des solutions efficaces, rapides et ciblées pour apaiser l'inflammation et réduire la douleur.",
-    "gamme_image": "/images/gammes/douleur.png",
+    "gamme_image": "/images/gammes/douleur.jpg",
     "products": [
       {
         "slug": "flamixen-gelule",
@@ -716,7 +716,7 @@
     "name": "Gastro-Entérologie",
     "icon": "FlaskConical",
     "description": "Soulagement du transit, de l'acidité et des troubles digestifs fonctionnels.",
-    "gamme_image": "/images/gammes/gastro.png",
+    "gamme_image": "/images/gammes/gastro.jpg",
     "products": [
       {
         "slug": "gavis-sachets",
@@ -779,7 +779,7 @@
     "name": "Urologie & Prostate",
     "icon": "Droplets",
     "description": "Solutions ciblées pour le confort urinaire et la santé prostatique.",
-    "gamme_image": "/images/gammes/urologie.png",
+    "gamme_image": "/images/gammes/urologie.jpg",
     "products": [
       {
         "slug": "prostatix",

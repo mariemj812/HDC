@@ -26,17 +26,21 @@ const HeroCarousel = ({ images }) => {
           <Heart size={32} color="var(--secondary-teal)" />
         </div>
         
-        <AnimatePresence mode="wait">
+        <AnimatePresence initial={false} mode="wait">
           {images && images.length > 0 && (
             <motion.img 
               key={currentImageIndex}
               src={images[currentImageIndex]} 
               alt="HDC Pharma Medical Tech" 
               className="hero-image"
-              initial={{ opacity: 0, scale: 1.1 }}
+              width={800}
+              height={800}
+              fetchPriority={currentImageIndex === 0 ? 'high' : 'auto'}
+              decoding={currentImageIndex === 0 ? 'sync' : 'async'}
+              initial={{ opacity: 0, scale: 1.04 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0 }}
-              transition={{ duration: 0.8 }}
+              transition={{ duration: 0.6 }}
               style={{ position: 'absolute', top: 0, left: 0 }}
             />
           )}

@@ -33,7 +33,7 @@ const Navigation = () => {
 
         {/* Logo */}
         <Link href="/" className="nav-logo">
-          <img src="/logo.png" alt="HDC Pharma Logo" className="nav-logo-img" />
+          <img src="/logo.png" alt="HDC Pharma Logo" className="nav-logo-img" width={83} height={52} fetchPriority="high" />
         </Link>
 
         {/* Desktop Menu */}

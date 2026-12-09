@@ -26,7 +26,7 @@ export default function Footer() {
           {/* Colonne 1 : Logo & Réseaux */}
           <div className="footer-brand-col">
             <Link href="/" className="footer-logo-link">
-              <img src="/logo-white.png" alt="HDC Pharma Logo" className="footer-logo-img" />
+              <img src="/logo-white.png" alt="HDC Pharma Logo" className="footer-logo-img" width={83} height={52} loading="lazy" decoding="async" />
             </Link>
             <p className="footer-tagline">
               Tous engagés, pour une meilleure santé. Depuis 2007, HDC assure la distribution et

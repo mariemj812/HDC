@@ -1,5 +1,4 @@
-/* ─── FONT ─── */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+/* ─── FONT (loaded via next/font/google --font-montserrat) ─── */
 
 .navbar {
   position: fixed;
@@ -46,7 +45,7 @@
   position: relative;
   text-decoration: none;
   color: var(--text-main, #1e293b);
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-montserrat), 'Montserrat', sans-serif;
   font-weight: 600;
   font-size: 0.9rem;
   letter-spacing: 0.01em;
@@ -83,7 +82,7 @@
 
 /* Bouton CTA */
 .nav-cta {
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-montserrat), 'Montserrat', sans-serif;
   font-weight: 700;
   font-size: 0.875rem;
   letter-spacing: 0.02em;
@@ -120,7 +119,7 @@
 .nav-mobile-link {
   text-decoration: none;
   color: var(--text-main, #1e293b);
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-montserrat), 'Montserrat', sans-serif;
   font-weight: 600;
   font-size: 1rem;
   padding: 0.875rem 0;
@@ -135,7 +134,7 @@
 
 .nav-mobile-menu .btn {
   margin-top: 1.25rem;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-montserrat), 'Montserrat', sans-serif;
   font-weight: 700;
   text-align: center;
 }

@@ -46,6 +46,10 @@ const GammeCard = ({ gamme, itemVariants, layout = "card", isReverse = false }) 
             <img
               src={gamme.gamme_image}
               alt={gamme.name}
+              width={800}
+              height={800}
+              loading="lazy"
+              decoding="async"
               onError={() => setImgError(true)}
             />
           ) : (
@@ -106,6 +110,10 @@ const GammeCard = ({ gamme, itemVariants, layout = "card", isReverse = false }) 
             src={gamme.gamme_image}
             alt={gamme.name}
             className="gamme-illustration"
+            width={800}
+            height={800}
+            loading="lazy"
+            decoding="async"
             onError={() => setImgError(true)}
           />
         ) : (
